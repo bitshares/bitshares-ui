@@ -152,14 +152,6 @@ export const settingsAPIs = {
             operator: "Witness: in.abit",
             contact: "telegram:abitmore"
         },
-        //{
-        //    url: "wss://btsws.roelandp.nl/ws",
-        //    region: "Northern Europe",
-        //    country: "Finland",
-        //    location: "Helsinki",
-        //    operator: "Witness: roelandp",
-        //    contact: "telegram:roelandp"
-        //},
         {
             url: "wss://api.dex.trading/",
             region: "Western Europe",
@@ -176,30 +168,6 @@ export const settingsAPIs = {
         //    operator: "Witness: blocksights",
         //    contact: "telegram:blocksights"
         //},
-        {
-            url: "wss://public.xbts.io/ws",
-            region: "Western Europe",
-            country: "Germany",
-            location: "Nuremberg",
-            operator: "Witness: xbtsio-wallet",
-            contact: "telegram: xbtsio"
-        },
-        {
-            url: "wss://cloud.xbts.io/ws",
-            region: "Northern America",
-            country: "U.S.A.",
-            location: "VG, Ashburn",
-            operator: "Witness: xbtsio-wallet",
-            contact: "telegram: xbtsio"
-        },
-        {
-            url: "wss://node.xbts.io/ws",
-            region: "Western Europe",
-            country: "Germany",
-            location: "Falkenstein",
-            operator: "Witness: xbtsio-wallet",
-            contact: "telegram: xbtsio"
-        },
         {
             url: "wss://api.bitsharesle.com:8443/ws",
             region: "Eastern Asia",
@@ -232,14 +200,6 @@ export const settingsAPIs = {
             location: "Paris",
             operator: "Witness: zapata42-witness",
             contact: "telegram:Zapata_42"
-        },
-        {
-            url: "wss://testnet.xbts.io/ws",
-            region: "TESTNET - Europe",
-            country: "Germany",
-            location: "Nuremberg",
-            operator: "Witness: xbtsio-wallet",
-            contact: "telegram: xbtsio"
         },
         {
             url: "wss://bitsharestestnet.loclx.io",
