@@ -42,7 +42,7 @@ export function getWalletURL() {
  */
 export function getFaucet() {
     return {
-        url: "https://faucet.xbts.io", // XBTS faucet, see https://trade.xbts.io
+        url: "https://faucet.bitface.date",
         show: true,
         editable: false
     };
